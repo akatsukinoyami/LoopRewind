@@ -125,6 +125,10 @@ function addSettings() {
 
 jQuery(() => {
     addSettings();
+    // "Trim incomplete sentences" cuts a reply at the last "!" — that is the "<!" of our marks.
+    if (ctx().powerUserSettings?.trim_sentences) {
+        toastr.warning('Turn off "Trim Incomplete Sentences" in Advanced Formatting, or it cuts off the <!--checkpoint--> and <!--death--> marks.', 'Loop Rewind', { timeOut: 0 });
+    }
     const { eventSource, eventTypes } = ctx();
     eventSource.on(eventTypes.MESSAGE_RECEIVED, onMessage);
     eventSource.on(eventTypes.CHAT_CHANGED, updatePrompt);

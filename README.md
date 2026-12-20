@@ -8,6 +8,8 @@ A SillyTavern extension for "return by death" time-loop roleplay.
 
 HTML comments are invisible in the chat, but the model still reads them.
 
+**Turn off "Trim Incomplete Sentences"** (Advanced Formatting). It cuts a reply at the last `!`, which is the `<!` of the marks, so the marks get lost. The extension shows a warning when it is on.
+
 ## Install
 
 Extensions → Install extension → paste this repository URL. Or copy the folder to `public/scripts/extensions/third-party/`.
