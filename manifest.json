@@ -1,0 +1,11 @@
+{
+    "display_name": "Loop Rewind",
+    "loading_order": 400,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "",
+    "author": "katsu",
+    "version": "0.1.0",
+    "minimum_client_version": "1.19.0"
+}
